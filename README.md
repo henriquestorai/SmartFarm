@@ -2,10 +2,7 @@
 
 Irrigação automatizada de precisão com IoT para o uso eficiente da água, alinhada à **ODS 6, meta 6.4 da Agenda 2030 da ONU**.
 
-Projeto da disciplina **Objetos Inteligentes Conectados** — Faculdade de Computação e Informática, Universidade Presbiteriana Mackenzie.
-Professor: Wallace Rodrigues de Santana.
-
-**Equipe:** Henrique Storai · Gabriel Athia · Pedro Kihara
+A v1 foi desenvolvida em grupo na disciplina **Objetos Inteligentes Conectados** (Mackenzie); a v2 é uma evolução individual.
 
 > 🎥 **Vídeo de apresentação:** https://youtu.be/c_Xx-OrByjk
 > 🔌 **Simulação no Wokwi:** https://wokwi.com/projects/481041963496115201 · https://wokwi.com/projects/481041940209331201
