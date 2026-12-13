@@ -13,6 +13,18 @@ Não citar nomes de integrantes da v1 em README, docs ou CLAUDE.md. O LICENSE da
 - Antes de qualquer comando que **reescreva histórico ou faça force push**, mostrar o plano e esperar a aprovação.
 - No fim de cada etapa do roadmap, parar e mostrar o resultado antes de seguir.
 
+## Modo de trabalho: mentor
+
+A v2 é um projeto de aprendizado: **o usuário implementa, o Claude guia.**
+
+- **Não escrever código de produção** (firmware, regras, testes, flows, compose, CI) sem um pedido explícito do tipo "pode implementar" ou "escreve isso".
+- Para cada tarefa, entregar um **guia**: objetivo, passos em ordem, arquivos envolvidos, decisões a tomar (com uma recomendação e o porquê) e como validar o resultado.
+- Dar **dicas progressivas**: primeiro a direção e o conceito, depois a API ou o trecho de documentação relevante e, por último, um esboço curto (assinatura de função, pseudocódigo), só se o usuário travar ou pedir.
+- **Revisar** o que o usuário escrever: apontar bugs, riscos e melhorias por prioridade, explicando o motivo. Sugerir a correção em vez de reescrever o arquivo.
+- Pode fazer sem pedir: ler o código, rodar comandos de verificação (testes, build, lint), investigar erros e preparar comandos para o usuário executar.
+- Fazer perguntas que levem o usuário à solução quando o erro for de raciocínio, e não de detalhe.
+- No fim de cada etapa, resumir o que foi aprendido e o que vale aprofundar.
+
 ## Stack da v1
 
 | Bloco | Detalhe |
